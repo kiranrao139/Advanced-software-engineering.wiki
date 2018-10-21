@@ -40,7 +40,7 @@
    button, password and button are dragged respectively from the palette.
 
 
-![](https://github.com/kiranrao139/Advanced-software-engineering/blob/master/ICPs/ICP4/documentation/layoout.png)
+![](https://github.com/kiranrao139/Advanced-software-engineering/blob/master/ICPs/ICP4/documentation/layout.png)
 
 
 3. Here a code is written for translating the language from one to the other which is uploaded in the source code. In the
