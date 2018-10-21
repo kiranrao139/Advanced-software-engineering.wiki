@@ -28,16 +28,14 @@ _professor : Yuggyung Lee_
 
 
 
-![](https://github.com/kiranrao139/ICP3/blob/master/documentation/edamam%20key.png)
+![](https://github.com/kiranrao139/Advanced-software-engineering/blob/master/ICPs/ICP3/documentation/edamam%20key.png)
 
 
 
 
 
 
-
-![](https://github.com/kiranrao139/ICP3/blob/master/documentation/watson%20text%20to%20speech%20key.png)
-
+![](https://github.com/kiranrao139/Advanced-software-engineering/blob/master/ICPs/ICP3/documentation/watson%20text%20to%20speech%20key.png)
 
 
 
@@ -57,8 +55,7 @@ https://api.edamam.com/api/nutrition-data?app_id=b14eeae1&app_key=dd733c0307965a
 This picture shows the code written in the API link
 
 
-![](https://github.com/kiranrao139/ICP3/blob/master/documentation/api.png)
-
+![](https://github.com/kiranrao139/Advanced-software-engineering/blob/master/ICPs/ICP3/documentation/api.png)
 
 
 edamam
@@ -80,8 +77,7 @@ The following picture shows the output of the total no. of calories present in 1
 
 
 
-![](https://github.com/kiranrao139/ICP3/blob/master/documentation/text%20output.png)
-
+![](https://github.com/kiranrao139/Advanced-software-engineering/blob/master/ICPs/ICP3/documentation/text%20output.png)
 
 
 
@@ -108,5 +104,4 @@ The output voice will be in the following way.
 
 
 
-![](https://github.com/kiranrao139/ICP3/blob/master/documentation/voice%20output.png)
-
+https://github.com/kiranrao139/Advanced-software-engineering/blob/master/ICPs/ICP3/documentation/voice%20output.png
