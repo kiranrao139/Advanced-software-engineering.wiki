@@ -26,31 +26,30 @@ Our main objective of our application is to display the basic details of the boo
 ### Design in Unity software
 A license key is generated in vuforia.
 
-![](https://github.com/kiranrao139/lab6/blob/master/documentation/1.vuforialicense%20key.png)
-
+![](https://github.com/kiranrao139/Advanced-software-engineering/blob/master/LABs/Lab6/documentation/1.vuforialicense%20key.png)
 
 The beneath screen capture demonstrates that the picture target information base is made in the vuforia.
 
-![](https://github.com/kiranrao139/lab6/blob/master/documentation/2.imageDataTarget.png)
+![](https://github.com/kiranrao139/Advanced-software-engineering/blob/master/LABs/Lab6/documentation/2.imageDataTarget.png)
 
 
 A photo of the book is transferred in the picture target database. It delineates the primary focuses for cover page perusing and furthermore gives rating for the picture quality.
 
-![](https://github.com/kiranrao139/lab6/blob/master/documentation/3.story.png)
+![](https://github.com/kiranrao139/Advanced-software-engineering/blob/master/LABs/Lab6/documentation/3.story.png)
 
 
 A text “hello world” is written in the unity software.
 
-![](https://github.com/kiranrao139/lab6/blob/master/documentation/4.designInUnity.png)
+![](https://github.com/kiranrao139/Advanced-software-engineering/blob/master/LABs/Lab6/documentation/4.designInUnity.png)
 
 
 ### Outputs
 
 
-![](https://github.com/kiranrao139/lab6/blob/master/documentation/5.output1.png)
+![](https://github.com/kiranrao139/Advanced-software-engineering/blob/master/LABs/Lab6/documentation/5.output1.png)
 
 
-![](https://github.com/kiranrao139/lab6/blob/master/documentation/6.output2.png)
+![](https://github.com/kiranrao139/Advanced-software-engineering/blob/master/LABs/Lab6/documentation/6.output2.png)
 
 
 
